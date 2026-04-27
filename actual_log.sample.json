@@ -1,0 +1,28 @@
+{
+  "2026-04-21": {
+    "food_events": 5,
+    "food_items": 12,
+    "food_quantity": 280,
+    "sport_sessions": 1,
+    "sport_minutes": 35,
+    "sport_km": 3.2,
+    "water_liters": 5,
+    "sleep_hours": 7.5,
+    "sleep_cycles": 1,
+    "fasting_hours": 16,
+    "fasting_events": 1
+  },
+  "2026-04-22": {
+    "food_events": 4,
+    "food_items": 10,
+    "food_quantity": 250,
+    "sport_sessions": 0,
+    "sport_minutes": 0,
+    "sport_km": 0,
+    "water_liters": 4,
+    "sleep_hours": 7.0,
+    "sleep_cycles": 1,
+    "fasting_hours": 15,
+    "fasting_events": 1
+  }
+}
